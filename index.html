@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible Interactive Photo Gallery</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>My Photo Gallery</h1>
+        <p>Explore beautiful pictures using your mouse or keyboard.</p>
+    </header>
+
+    <main>
+
+        <section class="preview-section">
+            <h2>Image Preview</h2>
+
+            <div id="image" role="status" aria-live="polite">
+                Hover over an image below to display here.
+            </div>
+        </section>
+
+        <section class="gallery-section">
+            <h2>Explore the Gallery</h2>
+
+            <div class="gallery">
+
+                <figure onmouseover="upDate(this.querySelector('img'))"
+                        onmouseleave="undo()"
+                        onfocus="upDate(this.querySelector('img'))"
+                        onblur="undo()">
+
+                    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=600"
+                         alt="Beautiful mountain landscape">
+
+                    <figcaption>Mountain Landscape</figcaption>
+                </figure>
+
+                <figure onmouseover="upDate(this.querySelector('img'))"
+                        onmouseleave="undo()"
+                        onfocus="upDate(this.querySelector('img'))"
+                        onblur="undo()">
+
+                    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600"
+                         alt="Beautiful tropical beach with blue ocean">
+
+                    <figcaption>Tropical Beach</figcaption>
+                </figure>
+
+                <figure onmouseover="upDate(this.querySelector('img'))"
+                        onmouseleave="undo()"
+                        onfocus="upDate(this.querySelector('img'))"
+                        onblur="undo()">
+
+                    <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=600"
+                         alt="Peaceful lake surrounded by mountains">
+
+                    <figcaption>Peaceful Lake</figcaption>
+                </figure>
+
+                <figure onmouseover="upDate(this.querySelector('img'))"
+                        onmouseleave="undo()"
+                        onfocus="upDate(this.querySelector('img'))"
+                        onblur="undo()">
+
+                    <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=600"
+                         alt="Blue ocean waves">
+
+                    <figcaption>Ocean Waves</figcaption>
+                </figure>
+
+                <figure onmouseover="upDate(this.querySelector('img'))"
+                        onmouseleave="undo()"
+                        onfocus="upDate(this.querySelector('img'))"
+                        onblur="undo()">
+
+                    <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600"
+                         alt="Beautiful green forest with sunlight">
+
+                    <figcaption>Green Forest</figcaption>
+                </figure>
+
+                <figure onmouseover="upDate(this.querySelector('img'))"
+                        onmouseleave="undo()"
+                        onfocus="upDate(this.querySelector('img'))"
+                        onblur="undo()">
+
+                    <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=600"
+                         alt="Snow covered mountain peaks">
+
+                    <figcaption>Snowy Mountains</figcaption>
+                </figure>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Accessible Interactive Photo Gallery</p>
+        <p>Created with HTML, CSS and JavaScript</p>
+    </footer>
+
+</body>
+</html>
